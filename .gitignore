@@ -1,0 +1,27 @@
+# Abhängigkeiten
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Umgebungsvariablen (nie committen!)
+.env
+.env.*
+
+# Build-Output
+client/dist/
+
+# Uploads
+server/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# macOS
+.DS_Store
+
+# TypeScript Build-Cache
+*.tsbuildinfo
+
+# Claude Code
+.claude/
