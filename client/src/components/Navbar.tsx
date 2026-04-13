@@ -47,6 +47,9 @@ export function Navbar() {
             </>
           ) : (
             <>
+              <Link to="/register" className="text-gray-300 hover:text-white transition-colors text-sm">
+                Registrieren
+              </Link>
               <Link to="/login" className="text-gray-300 hover:text-white transition-colors text-sm">
                 Anmelden
               </Link>

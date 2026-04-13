@@ -39,6 +39,12 @@ export function Home() {
         {!user && (
           <div className="flex gap-4 justify-center mt-8">
             <Link
+              to="/register"
+              className="bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-3 rounded-xl transition-colors"
+            >
+              Registrieren
+            </Link>
+            <Link
               to="/login"
               className="bg-gray-800 hover:bg-gray-700 text-white font-semibold px-8 py-3 rounded-xl transition-colors"
             >

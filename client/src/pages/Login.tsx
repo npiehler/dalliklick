@@ -63,6 +63,12 @@ export function Login() {
           >
             {loading ? 'Anmelden...' : 'Anmelden'}
           </button>
+          <p className="text-center text-gray-500 text-sm pt-2">
+            Noch kein Konto?{' '}
+            <Link to="/register" className="text-blue-400 hover:text-blue-300">
+              Registrieren
+            </Link>
+          </p>
         </form>
       </div>
     </div>

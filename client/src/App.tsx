@@ -4,6 +4,7 @@ import { Navbar } from './components/Navbar';
 import { ProtectedRoute } from './components/ProtectedRoute';
 import { Home } from './pages/Home';
 import { Login } from './pages/Login';
+import { Register } from './pages/Register';
 import { MyImages } from './pages/MyImages';
 import { MySequences } from './pages/MySequences';
 import { SequenceEditor } from './pages/SequenceEditor';
@@ -21,6 +22,7 @@ export default function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/login" element={<Login />} />
+              <Route path="/register" element={<Register />} />
               <Route path="/play/:id" element={<Game />} />
 
               <Route element={<ProtectedRoute />}>
